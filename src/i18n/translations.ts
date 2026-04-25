@@ -1,4 +1,4 @@
-export type Lang = "ar" | "en";
+export type Lang = "ar";
 
 export const translations = {
   ar: {
@@ -47,6 +47,15 @@ export const translations = {
         { title: "دعم 24/7", desc: "فريقنا متاح للرد على استفساراتك" },
       ],
     },
+    testimonials: {
+      title: "آراء عملائنا",
+      subtitle: "نفخر بثقة عملائنا ونسعى دائماً لتقديم الأفضل",
+      list: [
+        { name: "أحمد عبدالله", role: "عميل راضٍ", text: "خدمة ممتازة وسريعة جداً، أنجزوا معاملتي في وقت قياسي وباحترافية عالية. أنصح بالتعامل معهم بشدة." },
+        { name: "محمد خالد", role: "عميل مستمر", text: "موثوقية تامة، سهولة في التواصل ومتابعة ممتازة للطلب. تجربة رائعة ومريحة وستتكرر." },
+        { name: "عمر سالم", role: "عميل", text: "أسعار منافسة مقارنة بجودة وسرعة الخدمة، فريق الدعم كان متجاوباً معي في كل وقت. شكراً لكم." }
+      ]
+    },
     form: {
       title: "اطلب خدمتك الآن",
       subtitle: "املأ النموذج وسنتواصل معك مباشرة عبر واتساب",
@@ -71,76 +80,6 @@ export const translations = {
     },
     floatBtn: "تواصل واتساب",
   },
-  en: {
-    dir: "ltr" as "rtl" | "ltr",
-    nav: {
-      home: "Home",
-      services: "Services",
-      about: "About",
-      contact: "Request",
-    },
-    hero: {
-      badge: "Trusted • Fast • Professional",
-      title: "Abu Moataz",
-      subtitle: "Government Services Platform",
-      tagline: "Fast & Reliable Government Services",
-      cta: "Request Service Now",
-      ctaSecondary: "WhatsApp Us",
-    },
-    stats: {
-      clients: "Happy Clients",
-      services: "Services Available",
-      experience: "Years Experience",
-      support: "Customer Support",
-    },
-    services: {
-      title: "Our Services",
-      subtitle: "A complete suite of government and medical services",
-      list: [
-        { name: "Medical Excuse Certificate", desc: "Get certified medical leave quickly" },
-        { name: "Vehicle Registration Renewal", desc: "Renew without inspection hassle" },
-        { name: "Residency Medical Exam", desc: "Certified exam for residency renewal" },
-        { name: "Driving License Medical Exam", desc: "Medical exam for license issuance" },
-        { name: "Passport Medical Exam", desc: "Certified medical exam for passports" },
-        { name: "Health Certificates", desc: "Official health certificate issuance" },
-        { name: "Driver Card", desc: "Issue and renew driver cards" },
-        { name: "Operation Card", desc: "Fast operation card issuance" },
-      ],
-      request: "Request Now",
-    },
-    features: {
-      title: "Why Choose Us?",
-      items: [
-        { title: "Fast Delivery", desc: "We complete your transactions quickly" },
-        { title: "Trust & Security", desc: "100% certified and reliable services" },
-        { title: "Competitive Pricing", desc: "Best prices for top quality service" },
-        { title: "24/7 Support", desc: "Our team is always here to help" },
-      ],
-    },
-    form: {
-      title: "Request Your Service",
-      subtitle: "Fill the form and we'll contact you on WhatsApp",
-      name: "Full Name",
-      namePlaceholder: "Enter your name",
-      phone: "Mobile Number",
-      phonePlaceholder: "05xxxxxxxx",
-      service: "Required Service",
-      servicePlaceholder: "Select a service",
-      notes: "Additional Notes",
-      notesPlaceholder: "Add any extra details (optional)",
-      submit: "Send via WhatsApp",
-      success: "Redirecting to WhatsApp...",
-      errorRequired: "Please fill in all required fields",
-      errorPhone: "Invalid phone number",
-    },
-    whatsappMessage: (s: string, n: string, p: string, notes: string) =>
-      `Hello,\nI'd like to request: ${s}\nName: ${n}\nMobile: ${p}\nNotes: ${notes || "None"}`,
-    footer: {
-      rights: "All rights reserved",
-      tagline: "The premier platform for public services",
-    },
-    floatBtn: "Chat on WhatsApp",
-  },
 };
 
-export const WHATSAPP_NUMBER = "+967776273993";
+export const WHATSAPP_NUMBER = "966598795336";

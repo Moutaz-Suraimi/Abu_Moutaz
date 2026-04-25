@@ -1,5 +1,5 @@
-import { createContext, useContext, useEffect, useState, ReactNode } from "react";
-import { Lang, translations } from "./translations";
+import { createContext, useContext, ReactNode, useEffect } from "react";
+import { translations, Lang } from "./translations";
 
 interface LanguageContextType {
   lang: Lang;
@@ -7,40 +7,23 @@ interface LanguageContextType {
   t: typeof translations.ar;
 }
 
-const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
+const LanguageContext = createContext<LanguageContextType>({
+  lang: "ar",
+  setLang: () => {},
+  t: translations.ar
+});
 
 export const LanguageProvider = ({ children }: { children: ReactNode }) => {
-  const [lang, setLangState] = useState<Lang>("ar");
-
   useEffect(() => {
-    const saved = localStorage.getItem("lang") as Lang | null;
-    if (saved === "ar" || saved === "en") {
-      setLangState(saved);
-    } else {
-      const browser = navigator.language.toLowerCase();
-      setLangState(browser.startsWith("ar") ? "ar" : "en");
-    }
+    document.documentElement.lang = "ar";
+    document.documentElement.dir = "rtl";
   }, []);
 
-  useEffect(() => {
-    document.documentElement.lang = lang;
-    document.documentElement.dir = translations[lang].dir;
-  }, [lang]);
-
-  const setLang = (l: Lang) => {
-    localStorage.setItem("lang", l);
-    setLangState(l);
-  };
-
   return (
-    <LanguageContext.Provider value={{ lang, setLang, t: translations[lang] }}>
+    <LanguageContext.Provider value={{ lang: "ar", setLang: () => {}, t: translations.ar }}>
       {children}
     </LanguageContext.Provider>
   );
 };
 
-export const useLang = () => {
-  const ctx = useContext(LanguageContext);
-  if (!ctx) throw new Error("useLang must be used within LanguageProvider");
-  return ctx;
-};
+export const useLang = () => useContext(LanguageContext);

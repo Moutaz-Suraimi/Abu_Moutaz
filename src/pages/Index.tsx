@@ -3,6 +3,7 @@ import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
 import { Services } from "@/components/Services";
 import { Features } from "@/components/Features";
+import { Testimonials } from "@/components/Testimonials";
 import { RequestForm } from "@/components/RequestForm";
 import { Footer } from "@/components/Footer";
 import { WhatsAppFloat } from "@/components/WhatsAppFloat";
@@ -16,6 +17,7 @@ const Index = () => {
           <Hero />
           <Services />
           <Features />
+          <Testimonials />
           <RequestForm />
         </main>
         <Footer />

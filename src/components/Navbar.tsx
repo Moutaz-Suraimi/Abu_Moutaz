@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import logo from "@/assets/logo.jpg";
 
 export const Navbar = () => {
-  const { lang, setLang, t } = useLang();
+  const { lang, t } = useLang();
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
 
@@ -58,14 +58,6 @@ export const Navbar = () => {
         </div>
 
         <div className="flex items-center gap-3">
-          <button
-            onClick={() => setLang(lang === "ar" ? "en" : "ar")}
-            className="flex items-center gap-1.5 text-sm font-semibold text-gold hover:text-gold-light transition-colors px-3 py-1.5 rounded-full gold-border"
-            aria-label="Switch language"
-          >
-            <Globe className="w-4 h-4" />
-            {lang === "ar" ? "EN" : "AR"}
-          </button>
 
           <Button
             asChild
