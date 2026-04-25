@@ -117,6 +117,10 @@
     background-image: var(--gradient-gold);
     background-size: 200% auto;
     animation: shimmer-text 6s linear infinite;
+    /* Prevent clipping Arabic diacritics/dots on bg-clip-text */
+    padding: 0.15em 0.05em;
+    line-height: 1.4;
+    display: inline-block;
   }
 
   .gold-border {
