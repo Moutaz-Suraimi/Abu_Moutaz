@@ -1,0 +1,146 @@
+export type Lang = "ar" | "en";
+
+export const translations = {
+  ar: {
+    dir: "rtl" as "rtl" | "ltr",
+    nav: {
+      home: "الرئيسية",
+      services: "الخدمات",
+      about: "من نحن",
+      contact: "اطلب الخدمة",
+    },
+    hero: {
+      badge: "موثوق • سريع • احترافي",
+      title: "أبو معتز",
+      subtitle: "منصة التعقيب للخدمات العامة",
+      tagline: "ننجز معاملاتك بسرعة واحتراف",
+      cta: "اطلب الخدمة الآن",
+      ctaSecondary: "تواصل واتساب",
+    },
+    stats: {
+      clients: "عميل سعيد",
+      services: "خدمة متاحة",
+      experience: "سنوات خبرة",
+      support: "دعم متواصل",
+    },
+    services: {
+      title: "خدماتنا",
+      subtitle: "نقدم باقة متكاملة من الخدمات الحكومية والطبية",
+      list: [
+        { name: "سكليف عذر طبي", desc: "إصدار عذر طبي معتمد بسرعة" },
+        { name: "تجديد استمارة بدون فحص", desc: "تجديد استمارة المركبة بكل سهولة" },
+        { name: "فحص طبي إقامة", desc: "فحص طبي معتمد لتجديد الإقامة" },
+        { name: "فحص طبي رخصة قيادة", desc: "فحص طبي لاستخراج وتجديد الرخصة" },
+        { name: "فحص طبي جوازات", desc: "فحص طبي معتمد للجوازات" },
+        { name: "شهادات صحية", desc: "إصدار شهادات صحية رسمية" },
+        { name: "بطاقة سائق", desc: "استخراج وتجديد بطاقة السائق" },
+        { name: "كرت تشغيل", desc: "إصدار كرت تشغيل بسرعة" },
+      ],
+      request: "اطلب الآن",
+    },
+    features: {
+      title: "لماذا تختارنا؟",
+      items: [
+        { title: "سرعة الإنجاز", desc: "ننجز معاملاتك في أسرع وقت ممكن" },
+        { title: "ثقة وأمان", desc: "خدمات معتمدة وموثوقة 100%" },
+        { title: "أسعار منافسة", desc: "أفضل الأسعار مقابل أعلى جودة" },
+        { title: "دعم 24/7", desc: "فريقنا متاح للرد على استفساراتك" },
+      ],
+    },
+    form: {
+      title: "اطلب خدمتك الآن",
+      subtitle: "املأ النموذج وسنتواصل معك مباشرة عبر واتساب",
+      name: "الاسم الكامل",
+      namePlaceholder: "أدخل اسمك",
+      phone: "رقم الجوال",
+      phonePlaceholder: "05xxxxxxxx",
+      service: "الخدمة المطلوبة",
+      servicePlaceholder: "اختر الخدمة",
+      notes: "ملاحظات إضافية",
+      notesPlaceholder: "أضف أي تفاصيل إضافية (اختياري)",
+      submit: "إرسال عبر واتساب",
+      success: "جاري تحويلك إلى واتساب...",
+      errorRequired: "يرجى تعبئة جميع الحقول المطلوبة",
+      errorPhone: "رقم الجوال غير صحيح",
+    },
+    whatsappMessage: (s: string, n: string, p: string, notes: string) =>
+      `السلام عليكم،\nأرغب بطلب خدمة: ${s}\nالاسم: ${n}\nرقم الجوال: ${p}\nملاحظات: ${notes || "لا يوجد"}`,
+    footer: {
+      rights: "جميع الحقوق محفوظة",
+      tagline: "منصة التعقيب الأولى للخدمات العامة",
+    },
+    floatBtn: "تواصل واتساب",
+  },
+  en: {
+    dir: "ltr" as "rtl" | "ltr",
+    nav: {
+      home: "Home",
+      services: "Services",
+      about: "About",
+      contact: "Request",
+    },
+    hero: {
+      badge: "Trusted • Fast • Professional",
+      title: "Abu Moataz",
+      subtitle: "Government Services Platform",
+      tagline: "Fast & Reliable Government Services",
+      cta: "Request Service Now",
+      ctaSecondary: "WhatsApp Us",
+    },
+    stats: {
+      clients: "Happy Clients",
+      services: "Services Available",
+      experience: "Years Experience",
+      support: "Customer Support",
+    },
+    services: {
+      title: "Our Services",
+      subtitle: "A complete suite of government and medical services",
+      list: [
+        { name: "Medical Excuse Certificate", desc: "Get certified medical leave quickly" },
+        { name: "Vehicle Registration Renewal", desc: "Renew without inspection hassle" },
+        { name: "Residency Medical Exam", desc: "Certified exam for residency renewal" },
+        { name: "Driving License Medical Exam", desc: "Medical exam for license issuance" },
+        { name: "Passport Medical Exam", desc: "Certified medical exam for passports" },
+        { name: "Health Certificates", desc: "Official health certificate issuance" },
+        { name: "Driver Card", desc: "Issue and renew driver cards" },
+        { name: "Operation Card", desc: "Fast operation card issuance" },
+      ],
+      request: "Request Now",
+    },
+    features: {
+      title: "Why Choose Us?",
+      items: [
+        { title: "Fast Delivery", desc: "We complete your transactions quickly" },
+        { title: "Trust & Security", desc: "100% certified and reliable services" },
+        { title: "Competitive Pricing", desc: "Best prices for top quality service" },
+        { title: "24/7 Support", desc: "Our team is always here to help" },
+      ],
+    },
+    form: {
+      title: "Request Your Service",
+      subtitle: "Fill the form and we'll contact you on WhatsApp",
+      name: "Full Name",
+      namePlaceholder: "Enter your name",
+      phone: "Mobile Number",
+      phonePlaceholder: "05xxxxxxxx",
+      service: "Required Service",
+      servicePlaceholder: "Select a service",
+      notes: "Additional Notes",
+      notesPlaceholder: "Add any extra details (optional)",
+      submit: "Send via WhatsApp",
+      success: "Redirecting to WhatsApp...",
+      errorRequired: "Please fill in all required fields",
+      errorPhone: "Invalid phone number",
+    },
+    whatsappMessage: (s: string, n: string, p: string, notes: string) =>
+      `Hello,\nI'd like to request: ${s}\nName: ${n}\nMobile: ${p}\nNotes: ${notes || "None"}`,
+    footer: {
+      rights: "All rights reserved",
+      tagline: "The premier platform for public services",
+    },
+    floatBtn: "Chat on WhatsApp",
+  },
+};
+
+export const WHATSAPP_NUMBER = "+967776273993";
