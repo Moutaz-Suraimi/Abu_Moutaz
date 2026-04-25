@@ -6,10 +6,10 @@ const icons = [Zap, ShieldCheck, BadgePercent, Headphones];
 export const Features = () => {
   const { t } = useLang();
   return (
-    <section id="features" className="py-24 relative">
+    <section id="features" className="py-16 md:py-24 relative">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-black mb-4">
+          <h2 className="text-3xl md:text-5xl font-black mb-4">
             <span className="gold-text">{t.features.title}</span>
           </h2>
         </div>

@@ -54,15 +54,15 @@ export const RequestForm = () => {
   };
 
   return (
-    <section id="request" className="py-24 relative">
+    <section id="request" className="py-16 md:py-24 relative">
       <div className="absolute inset-0 bg-radial-gold opacity-50 pointer-events-none" />
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-2xl mx-auto">
           <div className="text-center mb-10">
-            <h2 className="text-4xl md:text-5xl font-black mb-4">
+            <h2 className="text-3xl md:text-5xl font-black mb-4">
               <span className="gold-text">{t.form.title}</span>
             </h2>
-            <p className="text-muted-foreground">{t.form.subtitle}</p>
+            <p className="text-sm md:text-base text-muted-foreground px-2">{t.form.subtitle}</p>
           </div>
 
           <form

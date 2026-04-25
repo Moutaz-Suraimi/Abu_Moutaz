@@ -24,13 +24,13 @@ export const Services = () => {
   };
 
   return (
-    <section id="services" className="py-24 relative">
+    <section id="services" className="py-16 md:py-24 relative">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16 animate-fade-in">
-          <h2 className="text-4xl md:text-5xl font-black mb-4">
+          <h2 className="text-3xl md:text-5xl font-black mb-4">
             <span className="gold-text">{t.services.title}</span>
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto px-2">
             {t.services.subtitle}
           </p>
         </div>

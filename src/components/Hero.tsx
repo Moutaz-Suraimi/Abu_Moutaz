@@ -15,7 +15,7 @@ export const Hero = () => {
   ];
 
   return (
-    <section id="home" className="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden">
+    <section id="home" className="relative min-h-screen flex items-center pt-24 pb-12 md:pb-16 overflow-hidden">
       <div className="absolute inset-0 bg-radial-gold pointer-events-none" />
       <div className="absolute top-1/4 -left-32 w-96 h-96 bg-gold/10 rounded-full blur-3xl animate-float" />
       <div className="absolute bottom-1/4 -right-32 w-96 h-96 bg-gold-light/10 rounded-full blur-3xl animate-float" style={{ animationDelay: "1s" }} />
@@ -27,13 +27,13 @@ export const Hero = () => {
             <span className="text-sm font-medium text-gold">{t.hero.badge}</span>
           </div>
 
-          <h1 className="text-5xl md:text-7xl lg:text-8xl font-black mb-4 leading-tight">
+          <h1 className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-black mb-4 leading-tight">
             <span className="gold-text">{t.hero.title}</span>
           </h1>
           <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-6 text-foreground/90">
             {t.hero.subtitle}
           </h2>
-          <p className="text-lg md:text-xl text-muted-foreground mb-10 max-w-2xl mx-auto">
+          <p className="text-base sm:text-lg md:text-xl text-muted-foreground mb-10 max-w-2xl mx-auto px-2">
             {t.hero.tagline}
           </p>
 
@@ -41,7 +41,7 @@ export const Hero = () => {
             <Button
               asChild
               size="lg"
-              className="bg-gradient-gold text-background hover:opacity-90 font-bold text-base px-8 h-14 rounded-full shadow-gold group"
+              className="bg-gradient-gold text-background hover:opacity-90 font-bold text-base px-8 h-14 rounded-full shadow-gold group w-full sm:w-auto"
             >
               <a href="#request">
                 {t.hero.cta}
@@ -52,7 +52,7 @@ export const Hero = () => {
               asChild
               size="lg"
               variant="outline"
-              className="group bg-transparent border-2 border-[#25D366] text-[#25D366] hover:bg-[#25D366] hover:text-white hover:border-[#25D366] font-bold text-base px-8 h-14 rounded-full transition-all duration-300 hover:shadow-[0_10px_40px_-10px_rgba(37,211,102,0.6)]"
+              className="group bg-transparent border-2 border-[#25D366] text-[#25D366] hover:bg-[#25D366] hover:text-white hover:border-[#25D366] font-bold text-base px-8 h-14 rounded-full transition-all duration-300 hover:shadow-[0_10px_40px_-10px_rgba(37,211,102,0.6)] w-full sm:w-auto"
             >
               <a
                 href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(

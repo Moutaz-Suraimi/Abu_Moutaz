@@ -8,7 +8,7 @@ export const Testimonials = () => {
   const getAvatar = (name: string) => `https://ui-avatars.com/api/?name=${encodeURIComponent(name)}&background=random&color=fff&size=150`;
 
   return (
-    <section id="testimonials" className="py-20 relative bg-background/50">
+    <section id="testimonials" className="py-16 md:py-24 relative bg-background/50">
       <div className="absolute inset-0 bg-radial-gold opacity-30 pointer-events-none" />
       
       <div className="container mx-auto px-4 relative z-10">
@@ -18,7 +18,7 @@ export const Testimonials = () => {
             <span className="text-sm font-medium text-gold">{t.testimonials.title}</span>
           </div>
           <h2 className="text-3xl md:text-5xl font-black mb-4 gold-text">{t.testimonials.title}</h2>
-          <p className="text-muted-foreground text-lg max-w-2xl mx-auto">{t.testimonials.subtitle}</p>
+          <p className="text-muted-foreground text-base sm:text-lg max-w-2xl mx-auto px-2">{t.testimonials.subtitle}</p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
